@@ -7,7 +7,7 @@ Replace `assets/hero.jpg` with your own landscape photo (about 2400px wide, JPG 
 Keep the same file name. Optionally regenerate `assets/og-image.jpg` (1200×630) for social previews.
 
 ## Email
-The "Notify me" button and footer use `hello@elvatextile.com`. Create that mailbox (or change the address in `index.html`).
+The "Notify me" button and footer use `mohammedalazaar@elvatextile.com`. Create that mailbox (or change the address in `index.html`).
 
 ## Files
 - `index.html` — page, SEO meta, Open Graph/Twitter, JSON-LD (Organization + WebSite)
